@@ -12,7 +12,10 @@
 
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"kenttonino/Labs-Golang/utils"
+)
 
 func sum(num_array []int, channel chan int) {
 	sum := 0
@@ -24,6 +27,8 @@ func sum(num_array []int, channel chan int) {
 }
 
 func main() {
+	utils.NewLine(2)
+
 	// Setup the array and channel.
 	num_array := []int{1, 2, 3, 4, 5, 6, 7}
 	channel := make(chan int)
@@ -49,4 +54,6 @@ func main() {
 
 	fmt.Printf("Goroutine #2: %d \n", x)
 	fmt.Printf("Goroutine #1: %d \n", y)
+
+	utils.NewLine(2)
 }
