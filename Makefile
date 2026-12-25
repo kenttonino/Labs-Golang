@@ -1,7 +1,7 @@
 .PHONY: build run-channels
-
-build:
+build-src-channels:
 	go build -o ./build/src_channels ./src_channels/main.go
-
-run-channels:
+src-channels:
 	go run ./src_channels/main.go
+
+.PHONY:
