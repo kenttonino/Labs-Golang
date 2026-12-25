@@ -16,5 +16,6 @@
 
 ```sh
 # Choose only the program you preferred to test.
-make run-channels
+make src-channels
+make src-json
 ```
